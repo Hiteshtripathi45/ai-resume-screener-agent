@@ -1,0 +1,39 @@
+HITESH TRIPATHI
+AI Engineer
+8010653742
+MUMBAI ,401208 , INDIA
+hiteshtripathi91@gmail.com
+https://github.com/Hiteshtripathi45
+ABOUT ME
+Aspiring AI/ML Intern with strong Python fundamentals and hands-on experience building LLM-based
+applications using LangChain and OpenAI. Interested in prompt engineering, NLP applications, and agent-style
+workflows, with a focus on learning through real-world projects.
+EDUCATION
+ACHIVERS COLLAGE OF COMMERCE AND MANAGEMENT ,
+MUMBAI UNIVERSITY
+bachlers of science it
+SKILL
+Programming
+Python (core syntax, functions, API usage)
+AI / ML
+Large Language Models (LLMs – application level)
+Natural Language Processing (text input/output, understanding & generation)
+Prompt Engineering (instruction design, response control)
+AI Agent basics (memory, tool usage via LangChain)
+Frameworks & Tools
+LangChain (LLM chains, prompt templates, memory)
+OpenAI API (LLM integration)
+Git & GitHub (version control)
+FastAPI (basic familiarity)
+VERSION CONTROL
+GitHub workflow: clone, add, commit, push, pull
+Maintains clean project structure and documentation
+PROJECT
+LangChain-Based AI Support Agent
+Tech: Python, LangChain, OpenAI API
+Built an AI support assistant using LangChain to handle user queries through structured
+prompts
+Implemented prompt templates to guide LLM behavior and improve response quality
+Used conversation memory to maintain short-term context across interactions
+Integrated OpenAI LLMs via API for text understanding and generation
+Managed project using GitHub for version control
